@@ -1,15 +1,16 @@
-// Last updated: 12/08/2026, 12:13:30
-class Solution {
-    public void moveZeroes(int[] nums) {
-         for(int i =0;i < nums.length;i++){
-            for(int j = 0;j<nums.length-i-1;j++){
-                if(nums[j] == 0   && nums[j+1] != 0){
-                    int temp = nums[j];
-                    nums[j] = nums[j+1];
-                    nums[j+1] = temp;
-                }
-            }
-        }
-        System.out.print(Arrays.toString(nums));
-    }
-}
+// Last updated: 07/12/2026, 11:13:27
+1class Solution {
+2    public void moveZeroes(int[] nums) {
+3    int j =0;
+4    for(int i =0;i<nums.length;i++){
+5        if(nums[i] != 0){
+6            int temp = nums[j];
+7            nums[j] = nums[i];
+8            nums[i] = temp;
+9        j++;
+10        }
+11    }
+12    System.out.print(Arrays.toString(nums)); 
+13    }
+14
+15}
