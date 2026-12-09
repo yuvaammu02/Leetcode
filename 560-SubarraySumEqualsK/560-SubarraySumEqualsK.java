@@ -1,17 +1,17 @@
-// Last updated: 12/08/2026, 12:06:11
-class Solution {
-    public int subarraySum(int[] nums, int k) {
-        HashMap<Integer,Integer> map = new HashMap<>();
-        map.put(0,1);
-        int c =0;
-        int p =0;
-        for(int num : nums){
-            p += num;
-            if(map.containsKey(p-k)){
-                c += map.get(p-k);
-            }
-            map.put(p,map.getOrDefault(p,0)+1);
-        }
-     return c;
-    }
-}
+// Last updated: 09/12/2026, 14:18:50
+1class Solution {
+2    public int subarraySum(int[] nums, int k) {
+3        int n = nums.length;
+4        int c =0;
+5        for(int i =0;i<n;i++){
+6            int s =0;
+7            for(int j = i;j<n;j++){
+8                s += nums[j];
+9                if(s== k){
+10                    c++;
+11                }
+12            }
+13        }       
+14        return c;
+15    }
+16}
