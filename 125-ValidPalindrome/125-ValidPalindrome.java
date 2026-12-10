@@ -1,21 +1,21 @@
-// Last updated: 12/08/2026, 12:21:01
-class Solution {
-    public boolean isPalindrome(String s) {
-        int left = 0;
-        int right = s.length() -1;
-        while(left < right){
-            while(left < right && !Character.isLetterOrDigit(s.charAt(left))){
-                left++;
-            }
-            while(left < right && !Character.isLetterOrDigit(s.charAt(right))){
-                right--;
-            }
-            if(Character.toLowerCase(s.charAt(left)) != Character.toLowerCase(s.charAt(right))){
-                return false;
-            }
-            left++;
-            right--;
-        }
-        return true;
-    }
-}
+// Last updated: 10/12/2026, 11:21:07
+1class Solution {
+2    public boolean isPalindrome(String s) {
+3        int l =0;
+4        int r = s.length()-1;
+5        while(l < r){
+6            while(l < r && !Character.isLetterOrDigit(s.charAt(l))){
+7                l++;
+8            }
+9            while(l < r && !Character.isLetterOrDigit(s.charAt(r))){
+10                r--;
+11            }
+12            if(Character.toLowerCase(s.charAt(l)) != Character.toLowerCase(s.charAt(r))){
+13                 return false;
+14            }
+15                l++;
+16                r--;
+17        }
+18        return true;
+19    }
+20}
