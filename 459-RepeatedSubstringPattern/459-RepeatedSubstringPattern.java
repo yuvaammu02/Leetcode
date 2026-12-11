@@ -1,18 +1,7 @@
-// Last updated: 12/08/2026, 12:08:31
-class Solution {
-    public boolean repeatedSubstringPattern(String str) {
-        int l = str.length();
-	for(int i=l/2;i>=1;i--) {
-		if(l%i==0) {
-			int m = l/i;
-			String subS = str.substring(0,i);
-			StringBuilder sb = new StringBuilder();
-			for(int j=0;j<m;j++) {
-				sb.append(subS);
-			}
-			if(sb.toString().equals(str)) return true;
-		}
-	}
-	return false;
-    }
-}
+// Last updated: 11/12/2026, 14:20:02
+1class Solution {
+2    public boolean repeatedSubstringPattern(String s) {
+3       String str = s+s;
+4       return str.substring(1,str.length()-1).contains(s);
+5    }
+6}
