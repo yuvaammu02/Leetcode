@@ -1,24 +1,19 @@
-// Last updated: 12/08/2026, 12:17:10
-class Solution {
-    public void rotate(int[] nums, int k) {
-        int n = nums.length;
-        if(k > n){
-            k = k%n;
-        }
-        for(int i = 0,j = n-1;i<j;i++,j--){
-            int temp = nums[i];
-            nums[i] = nums[j];
-            nums[j] = temp;
-        }
-        for(int i = 0,j=k-1;i<j;i++,j--){
-             int temp = nums[i];
-            nums[i] = nums[j];
-            nums[j] = temp;
-        }
-        for(int i = k,j = n-1;i<j;i++,j--){
-             int temp = nums[i];
-            nums[i] = nums[j];
-            nums[j] = temp;
-        }
-    }
-}
+// Last updated: 12/12/2026, 13:49:57
+1class Solution {
+2    public void rotate(int[] nums, int k) {
+3          int n = nums.length;
+4           k = k%n;
+5           reverse(nums,0,n-1);
+6           reverse(nums,0,k-1);
+7           reverse(nums,k,n-1);
+8        }
+9        static void reverse(int[] nums,int i,int j){
+10            while(i <j){
+11                int temp = nums[i];
+12                nums[i] =  nums[j];
+13                nums[j] = temp;
+14                i++;
+15                j--;
+16            }
+17        }
+18    }
